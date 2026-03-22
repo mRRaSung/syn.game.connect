@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta name="theme-color" content="#fff9f0">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="連連看">
+  <link rel="manifest" href="data:application/json;base64,eyJuYW1lIjogIlx1NTJkNVx1NzI2OVx1OTAyM1x1OTAyM1x1NzcwYiIsICJzaG9ydF9uYW1lIjogIlx1OTAyM1x1OTAyM1x1NzcwYiIsICJkZXNjcmlwdGlvbiI6ICJcdTUyZDVcdTcyNjlcdTkxNGRcdTVjMGRcdTZkODhcdTk2NjRcdTc2Y2FcdTY2N2FcdTkwNGFcdTYyMzIiLCAic3RhcnRfdXJsIjogIi4vIiwgInNjb3BlIjogIi4vIiwgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsICJvcmllbnRhdGlvbiI6ICJwb3J0cmFpdCIsICJiYWNrZ3JvdW5kX2NvbG9yIjogIiNmZmY5ZjAiLCAidGhlbWVfY29sb3IiOiAiI2ZmZjlmMCIsICJsYW5nIjogInpoLVRXIiwgImljb25zIjogW3sic3JjIjogImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBTUFBQUFEQUNBWUFBQUJTM0d3SEFBQUZ3a2xFUVZSNG5PM2J5NUhiU2hCRTBZSkNPM3BBUjJTTnJKTTFjbVE4MEhxMEVSUWtCbjgwdWo1NXovYkZHeks2TXJ0QUJqV1lzODgvSDUvZTd3Ritoc2R6Y0gzOTNpOUk0TEdtZHlHNnZCaWh4eGs5eW5EckN4Qjh0SEJuRVc3NXd3UWZkN2lqQ0UzL0lNRkhEeTJMME9RUEVYeDRhRkdFYjFmL0FPR0hseGJadTFRQXdnOXZWek40YW9VUWZFUjA1cEhvOEFZZy9JanFURFlQRllEd0k3cWpHZDFkQU1LUExJNWtkVmNCQ0QreTJadlp5MStEQXBsdEZvRGJIMW50eWU1cUFRZy9zdHZLOEdJQkNEK3FXTXN5bndFZ2JiWUEzUDZvWmluVGJBQkkrMUlBYm45VU5aZHROZ0NrdlJXQTJ4L1ZUVFArM2V1TnlQajEvSDNwLy8vNThhUFJPOEdNLzcrZjV2YS80R3JJejZJY3A0My9kb0FDbk9FVitDMFVZamNLY0ZUVTBDK2hES3ZlQ2tENEYyUUwvUkxLTUd0NFBBY0tNS2RLOEtjb3doc0s4S3BxNkpkUUJncGdabnJCbnhJdXd2QjREb05zK05XRFB5VmFCTDBDRVB4MVlrWFEraTBRNGQ4bWRrWWFHMEJzcU0wSWJJUDZHNER3bnlkd2RuVTNnTUR3dWlxNkRXcHVBTUxmWHRFenJWZUFvb01Lb2VEWjFua0VLamljMElvOEV0WFlBSVMvdnlKbm5yOEFSUWFSVW9HenoxMkFBZ05JTC9rTThoWWcrY0dYa25nV09RdVErTURMU2pxVGZBVklldEFTRXM0bVZ3RVNIckNjWkRQS1U0QmtCeXN0MGF4eUZDRFJnZUtmSkRPTFg0QWtCNGtaQ1dZWHZ3REFqV0lYSU1FTmdnM0JaeGkzQU1FUERnY0VubVhNQWdRK01Kd1VkS1l4Q3dCMEVxOEFRVzhLTkJCd3RyRUtFUENBMEZpd0djY3FBTkJabkFJRXV4bHdvMEN6amxHQVFBZUNUb0xNUEVZQkFDZitCUWh5RThCQmdObjdGd0J3NUZ1QUFEY0FuRGxuZ0EwQWFYNEY0UGJIeURFTGJBQklvd0NRNWxNQUhuOHc1WlFKTmdDazlTOEF0eitXT0dTRERRQnBGQURTK2hhQXh4OXM2WndSTmdDa1VRQkk2MWNBSG4rd1Y4ZXNzQUVnalFKQUdnV0F0RDRGNFBrZlIzWEtEQnNBMGlnQXBGRUFTS01Ba0VZQklJMENRTnI5QmVBclVKelZJVHRzQUVpakFKQkdBU0NOQWtBYUJZQTBDZ0JwRkFEU0tBQ2tVUUJJb3dDUVJnRWdqUUpBR2dXQU5Bb0FhUlFBMHU0dndNK1BIN2UvQm1ycWtCMDJBS1JSQUVpakFKQkdBU0NOQWtBYUJZQzBQZ1hncTFBYzFTa3piQUJJb3dDUVJnRWdyVjhCK0J5QXZUcG1oUTBBYVJRQTB2b1dnTWNnYk9tY0VUWUFwRkVBU090ZkFCNkRzTVFoRzJ3QVNQTXBBRnNBVTA2WllBTkFHZ1dBTkw4QzhCaUVrV01XMkFDUTVsc0F0Z0NjTThBR2dEVC9BckFGZEFXWXZYOEJBRWN4Q2hEZ0prQm5RV1llb3dCbVlRNEVIUVNhZFp3Q0FBNWlGU0RRellDYkJKdHhyQUtZaFRzZ05CUnd0dkVLQUhRVXN3QUJid3BjRkhTbU1RdGdGdmJBY0VMZ1djWXRnRm5vZzhOT3dXY1l1d0RBemVJWElQZ05naFVKWmhlL0FHWXBEaElUU1dhV293Qm1hUTRVbG1wV2VRcGdsdXBnWlNXYlVhNENtS1U3WUNrSlo1T3ZBR1lwRDdxOHBEUEpXUUN6dEFkZVV1Slo1QzJBV2VxREx5UDVESElYd0N6OUFGSXJjUGI1QzJCV1loRHBGRG56NGZQUHg2ZjNtMmpxMS9PMzkxc29yVWp3UnpVMndLdGlBd3FsNE5uV0s0Qlp5VUc1SzNxbTlSNkJwbmdrdXFabzhFYzFOOENyNGdPOGxjRFoxZDhBcjlnRyt3Z0VmMVIvQTd3U0d1eHBZbWVrdFFGZXNRM2VpUVYvTkppWnlaYkFqQ0tJQnQvTWJIZzhCd293VWl1Q2NQQkhGR0JKMVRJUStqY1VZRXVWSWhEOFdmOExZRVlKTm1VckE2RmZOVHllZzltL0Q4Rm1GT0NRcUdVZzlMdFJnSmE4Q2tIZ1QvdFNBRE5LY0l1cjVTRGt6WTNoTjZNQUVQUmFnRzlML3dHb2FKcHhyZDhDQVJOZkNzQVdRRlZ6MldZRFFOcHNBZGdDcUdZcDAyd0FTRnNzQUZzQVZheGxlWFVEVUFKa3Q1WGh6VWNnU29DczltU1h6d0NRdHFzQWJBRmtzemV6dXpjQUpVQVdSN0o2NkJHSUVpQzZveGs5L0JtQUVpQ3FNOW04RkdaK1BvMElybHpLbDc0RllodkEyOVVNWHY0YWxCTEFTNHZzTlEwdmowVG9vZVdsZTh2dFRSRndoenVlTm01OWZLRUlhT0hPeCt3dXorOFVBV2YwK0h6Wi9RTXNaY0NhM2wrcXVIK0RReUcwZVgrTCtCZVVrLzhMZnRmakJRQUFBQUJKUlU1RXJrSmdnZz09IiwgInNpemVzIjogIjE5MngxOTIiLCAidHlwZSI6ICJpbWFnZS9wbmciLCAicHVycG9zZSI6ICJhbnkgbWFza2FibGUifSwgeyJzcmMiOiAiZGF0YTppbWFnZS9wbmc7YmFzZTY0LGlWQk9SdzBLR2dvQUFBQU5TVWhFVWdBQUFnQUFBQUlBQ0FZQUFBRDBlTlQ2QUFBUkwwbEVRVlI0bk8zY3kyRWJSeGFHMFlLM3pJQ0pPSnFKenRFNEVXWGd0V1poVTRKRUVPaEhkYjMrYzdhekdMTE51dmRqTmFoYm9hbnYvM3o3M3Z0ckFCalI3ZTM5MXZ0clNPSmhYOENTQjZoTEhOVG5nWjVrMlFQMElRck84ZkIyc3ZBQnhpUUk5dkd3TnJEMEFlWWlCbDd6Z0I2dzhBSFdJZ2crODBEdVdQd0FheE1DUDhVL0NFc2ZJRk42RE1SKzh4WS9BS1hraGtEY04yM3hBL0JJV2doRWZMT1dQZ0I3Sk1UQTB0K2d4US9BR1N1SHdCKzl2NENyV1A0QW5MWHlMbG11YkZiK2p3VkFQNnZkQml6enpWajhBTFN3U2doTS8wMVkvQUQwTUhzSVRQMFpBTXNmZ0Y1bTMwRlQxc3ZzRHgyQXRjeDRHekRkRFlEbEQ4Qm9adHhOVXdYQWpBOFlnQXl6N2FncHJpeG1lNmdBWkp2aGxjRHdOd0NXUHdDem1XRjNEUjBBTXp4QUFIaGs5QjAyNUJYRjZBOE5BUFlZOFpYQWNEY0FsajhBcXhseHR3MFZBQ00rSUFDb1liUWROMHdBalBaZ0FLQzJrWGJkRUFFdzBnTUJnQ3VOc3ZPNkI4QW9Ed0lBV2hsaDkzVU5nQkVlQUFEMDBIc0hkZ3VBM3Q4NEFQVFdjeGQyQ1FETEh3RCsxV3NuTmc4QXl4OEFmdFZqTnpZTkFNc2ZBQjVydlNPYkJZRGxEd0RQdGR5VlRRTEE4Z2VBYlZydHpNc0R3UElIZ0gxYTdNNUxBOER5QjRCanJ0NmgzZjhsUUFDZ3Zjc0N3Ry8vQUhET2xidjBrZ0N3L0FHZ2pxdDJhdlVBc1B3Qm9LNHJkcXZQQUFCQW9Lb0I0TGQvQUxoRzdSMWJMUUFzZndDNFZzMWRXeVVBTEg4QWFLUFd6dlVaQUFBSWREb0EvUFlQQUczVjJMMm5Bc0R5QjRBK3p1NWdyd0FBSU5EaEFQRGJQd0QwZFdZWHV3RUFnRUNIQXNCdi93QXdocU03MlEwQUFBVGFIUUIrK3dlQXNSelp6YnNDd1BJSGdESHQzZEZlQVFCQW9NMEI0TGQvQUJqYm5sM3RCZ0FBQWdrQUFBaTBLUUJjL3dQQUhMYnViRGNBQUJEb1pRRDQ3UjhBNXJKbGQ3c0JBSUJBdDJmL285LytZUkovdmYvZDlQL3ZmOS8rYlByL0J4eHllM3YvY3M4TEFCaFo2OFZlbTFDQXJnUUFqR3oySlgrVU9JRExIUW9BeXg4dWtMcnN0eElGVU4xWEVTQUE0Q3FXZlIyaUFFN1pGUUNXUCt4azJiY2xDbUNYUnhFZ0FPQW9TMzhNWWdCZUVnQndob1UvQjBFQW53Z0EyTXZTbjVzWWdGTEt4Z0N3L0lsbTRhOU5FQkRzOXdnUUFHRHBaeElEaEJFQThNSGlweFFoUUl5bkFXRDVzenhMbjJmRUFJdTdqd0FCd1Bvc2ZZNFFBeXhJQUpEQjRxY0dJY0JDQkFCcnMvaTVnaEJnQVE4RHdQSm5hcFkrTFlrQkp2WVJBUUtBdVZuODlDUUVtSkFBWUc0V1B5TVJBa3hFQURBbmk1K1JDUUVtSUFDWWk4WFBUSVFBQS9zbEFDeC9obVh4TXpNaHdLQnViKzgzQWNDWUxINVdJZ1FZakFCZ1BCWS9LeE1DREVJQU1BNkxueVJDZ001dWIrKzNQM3AvRVdENUU4ZlBQQU53QTBBL2hpQzREYUFMcndEb3crS0h6NFFBRGQzZTNtODN5NTltTEg1NFRRalFpTThBMElibEQ5czRLelRpQm9CckdXWnduTnNBTHVRR2dPdFkvbkNPTThTRjNBQlFuNkVGOWJrTm9ESTNBTlJsK2NNMW5DMHFjd05BSFlZVHRPTTJnQXJjQUhDZTVROXRPWE5VSUFBNHh5Q0NQcHc5VHZJS2dHTU1IeGlIVndJYzRBYUEvU3gvR0lzenlRRUNnSDBNR2hpVHM4bE9YZ0d3amVFQzgvQktnQTNjQVBDYTVROXpjV2JaUUFEd25FRUNjM0oyZWNFckFCNHpQR0FkWGdud2dCc0FQclA4WVMzT05BOElBSDVsVU1DYW5HMStJd0Q0eVlDQXRUbmozQkVBL010Z2dBek9PdjhSQUJnSWtNYVpwd2dBREFMSTVPekg4MmVBcVJ4KzRJTS9FNHprQmlDUjVRL2NNeE1pQ1lBMERqcndpTmtRUndBa2NjQ0JaOHlJS0FJZ2hZTU5iR0ZXeEJBQUNSeG9ZQTh6STRJQVdKMkREQnhoZGl4UEFLek1BUWJPTUVPV0pnQlc1ZUFDTlpnbHl4SUFLM0pnZ1pyTWxDVUpnTlU0cU1BVnpKYmxDSUNWT0tEQWxjeVlwUWlBVlRpWVFBdG16VElFQUFBRUVnQXJVT1JBUzJiT0VnVEE3QnhFb0Flelozb0NZR1lPSU5DVEdUUTFBVEFyQnc4WWdWazBMUUV3SXdjT0dJbVpOQ1VCTUJzSERSaVIyVFFkQVRBVEJ3d1ltUmsxRlFFQUFJRUV3Q3lVTlRBRHMyb2FBbUFHRGhRd0V6TnJDZ0pnZEE0U01DT3phM2dDQUFBQ0NZQ1JLV2hnWm1iWTBBVEFxQndjWUFWbTJiQUV3SWdjR0dBbFp0cVFCQUFBQkJJQW8xSEt3SXJNdHVFSWdKRTRJTURLekxpaENJQlJPQmhBQXJOdUdBSUFBQUlKZ0JFb1lpQ0ptVGNFQWRDYmd3QWtNdnU2RXdBQUVFZ0E5S1NBZ1dSbVlGY0NvQmMvK0FCbVlVY0NBQUFDQ1lBZUZDL0FUMlppRndLZ05UL29BSitaamMwSkFBQUlKQUJhVXJnQVh6TWpteElBQUJCSUFMU2liQUZlTXl1YkVRQUFFRWdBdEtCb0FiWXpNNXNRQUZmemd3eXduOWw1T1FFQUFJRUV3SlVVTE1CeFp1aWxCQUFBQkJJQVYxR3VBT2VacFpjUkFBQVFTQUJjUWJFQzFHT21Ya0lBQUVBZ0FWQ2JVZ1dvejJ5dFRnQUFRQ0FCVUpOQ0JiaU9HVnVWQUFDQVFBS2dGbVVLY0QyenRob0JBQUNCQkVBTmloU2dIVE8zQ2dFQUFJRUV3RmxLRktBOXMvYzBBUUFBZ1FRQUFBUVNBR2U0Z2dMb3h3dytSUUFBUUNBQmNKVHlCT2pQTEQ1TUFBQkFJQUZ3aE9JRUdJZVpmSWdBQUlCQUFnQUFBZ21BdlZ3MUFZekhiTjVOQUFCQUlBRUFBSUVFd0I2dW1BREdaVWJ2SWdBQUlKQUEyRXBaQW96UHJONU1BQUJBSUFFQUFJRUV3QmF1bEFEbVlXWnZJZ0FBSUpBQUFJQkFBZ0FBQWdtQVY3eExBcGlQMmYyU0FBQ0FRQUlBQUFJSmdHZGNJUUhNeXd4L1NnQUFRQ0FCQUFDQkJBQUFCQklBWC9IdUNHQitadm1YQkFBQUJCSUFBQkJJQUR6aXlnaGdIV2I2UXdJQUFBSUpBQUFJSkFBQUlKQUFBSUJBQXVCM1Bpd0NzQjZ6L1JNQkFBQ0JCQUFBQkJJQUFCQklBQUJBSUFGd3o0ZEVBTlpseHY5Q0FBQkFJQUVBQUlFRUFBQUVFZ0FBRUVnQWZQRGhFSUQxbWZVL0NBQUFDQ1FBQUNDUUFBQ0FRQUlBQUFJSkFBQUlKQUFBSUpBQUtNV2ZoUUFrTWZOTEtRSUFBQ0lKQUFBSUpBQUFJSkFBQUlCQUFnQUFBZ2tBQUFna0FBQWdrQUFBZ0VBQ0FBQUNDUUQvSWhSQUhyTmZBQUJBSWdFQUFJRUVBQUFFRWdBQUVFZ0FBRUFnQVFBQWdRUUFBQVFTQUFBUVNBQUFRQ0FCQUFDQkJBQUFCQklBQUJCSUFBQkFJQUVBQUlFRUFBQUVFZ0FBRUVnQUFFQWdBUUFBZ1FRQUFBUVNBQUFRU0FBQVFDQUJBQUNCQkFBQUJCSUFBQkJJQUFCQUlBRUFBSUVFQUFBRUVnRC8rL1puN3k4QmdNYk1mZ0VBQUlrRUFBQUVFZ0FBRUVnQUFFQWdBUUFBZ1FRQUFBUVNBQUFRU0FBQVFDQUJBQUNCQkVBcC9rVW9nQ1JtZmlsRkFBQkFKQUVBQUlFRUFBQUVFZ0FBRUVnQUFFQWdBUUFBZ1FUQUIzOFdBckErcy80SEFRQUFnUVFBQUFRU0FBQVFTQUFBUUNBQmNNK0hRd0RXWmNiL1FnQUFRQ0FCQUFDQkJBQUFCQklBQUJCSUFQek9oMFFBMW1PMmZ5SUFBQ0NRQUFDQVFBSUFBQUlKQUFBSUpBQWU4V0VSZ0hXWTZROEpBQUFJSkFBQUlKQUErSW9ySTRENW1lVmZFZ0FBRUVnQUFFQWdBUUFBZ1FUQU05NGRBY3pMREg5S0FBQkFJQUVBQUlFRXdDdXVrQURtWTNhL0pBQUFJSkFBQUlCQUFnQUFBZ21BTGJ4TEFwaUhtYjJKQUFDQVFBSUFBQUlKZ0sxY0tRR016NnplVEFBQVFDQUJzSWV5QkJpWEdiMkxBQUNBUUFJQUFBSUpnTDFjTVFHTXgyemVUUUFBUUNBQkFBQ0JCTUFScnBvQXhtRW1IeUlBQUNDUUFEaEtjUUwwWnhZZkpnQUFJSkFBT0VONUF2UmpCcDhpQUFBZ2tBQUFnRUFDNEN4WFVBRHRtYjJuQ1FBQUNDUUFhbENpQU8yWXVWVUlBQUFJSkFCcVVhUUExek5ycXhFQUFCQklBTlNrVEFHdVk4WldKUUFBSUpBQXFFMmhBdFJudGxZbkFBQWdrQUM0Z2xJRnFNZE12WVFBQUlCQUF1QXFpaFhnUExQME1nSUFBQUlKZ0NzcFY0RGp6TkJMQ1FBQUNDUUFycVpnQWZZek95OG5BRnJ3Z3d5d25ablpoQUFBZ0VBQ29CVkZDL0NhV2RtTUFBQ0FRQUtnSldVTDhEVXpzaWtCQUFDQkJFQnJDaGZnTTdPeE9RSFFneDkwZ0ovTXhDNEVBQUFFRWdDOUtGNEFzN0FqQWRDVEgzd2dtUm5ZbFFBQWdFQUNvRGNGRENReSs3b1RBQ053RUlBa1p0NFFCQUFBQkJJQW8xREVRQUt6YmhnQ1lDUU9CckF5TTI0b0FtQTBEZ2l3SXJOdE9BSUFBQUlKZ0JFcFpXQWxadHFRQk1Db0hCaGdCV2Jac0FUQXlCd2NZR1ptMk5BRUFBQUVFZ0NqVTlEQWpNeXU0UW1BR1RoSXdFek1yQ2tJZ0ZrNFVNQU16S3BwQ0FBQUNDUUFacUtzZ1pHWlVWTVJBTE54d0lBUm1VM1RFUUF6Y3RDQWtaaEpVeElBczNMZ2dCR1lSZE1TQUROejhJQ2V6S0NwQ1lEWk9ZQkFEMmJQOUFUQUNoeEVvQ1V6WndrQ0FBQUNDWUJWS0hLZ0JiTm1HUUpnSlE0bWNDVXpaaWtDWURVT0tIQUZzMlU1QW1CRkRpcFFrNW15SkFHd0tnY1dxTUVzV1pZQVdKbURDNXhoaGl4TkFLek9BUWFPTUR1V0p3QVNPTWpBSG1aR0JBR1F3b0VHdGpBcllnaUFKQTQyOEl3WkVVVUFwSEhBZ1VmTWhqZ0NJSkdERHR3ekV5TGR2di96N1h2dkw0S08vbnIvdS9lWEFIUmk4VWR6QTVET0FJQk16bjQ4QVlCQkFHbWNlWW9BNElPQkFCbWNkZjRqQVBqSllJQzFPZVBjRVFEOHlvQ0FOVG5iL0VZQThKbEJBV3R4cG5uQW53SHluRDhUaEhsWi9EemhCb0RuREJDWWs3UExDd0tBMXd3U21Jc3p5d1plQWJDUFZ3SXdMb3VmSGR3QXNJOEJBMk55TnRsSkFMQ2ZRUU5qY1NZNXdDc0F6dkZLQVBxeCtEbkJEUURuR0VEUWg3UEhTUUtBOHd3aWFNdVpvd0t2QUtqTEt3RzRqc1ZQUlc0QXFNdUFnbXM0VzFUbUJvRHJ1QTJBOHl4K0x1SUdnT3NZWEhDT004U0YzQURRaHRzQTJNN2lwd0UzQUxSaG9NRTJ6Z3FOM0VvcHhTMEFUYmtOZ004c2ZocTZ2YjNmQkFEOUNBR3crT2xDQURBR0lVQWlpNStPYm0vdk41OEJvRCtEa0RSKzVobUFHd0RHNGphQWxWbjhETUlyQU1ZbEJGaUp4YzlnQkFEakV3TE16T0puVUQ4Q29CUVJ3T0NFQURPeCtCblk3ZTM5VnNwL253RW9SUUF3Q1NIQXlDeCtKaUFBbUpzUVlDUVdQeE1SQUt4QkNOQ1R4YytFQkFCckVRSzBaUEV6c1U4QlVJb0lZQkZpZ0N0WStpemdZL21YSWdCWW1SQ2dCb3VmaFFnQXNnZ0JqckQ0V1pBQUlKY1k0QmxMbjhWOUdRQ2xpQUNDaUFGS3NmU0pjYi84U3hFQUlBUlNXZnlFRVFEd2pCaFltNlZQc0pjQlVJb0lnQjhFd2R3c2ZDaWxmRjcrcFFnQTJFNE16TUhTaDA4RUFOUWtDTVpnNGNOTEFnQ3VJZ2Jhc3ZSaGw4MEJVSW9JZ05ORVFSMldQWnp5YVBtWElnQ2dMVkh3bkdVUDFlME9nRkpFQURTUkdnV1dQVnp1cStWZmlnQ0FzYzBlQjVZOGRDVUFZSFd0UThGaWh5a2NEb0JTUkFBQXpPalo4aStsbEQ5YWZTRUF3RGhlQnNDcmdnQUF4ckpsZDdzQkFJQkFtd0xBTFFBQXpHSHJ6bllEQUFDQkJBQUFCTm9jQUY0REFNRFk5dXhxTndBQUVHaFhBTGdGQUlBeDdkM1J1MjhBUkFBQWpPWElidllLQUFBQ0hRb0F0d0FBTUlhak85a05BQUFFT2h3QWJnRUFvSzh6dTlnTkFBQUVPaFVBYmdFQW9JK3pPL2owRFlBSUFJQzJhdXhlcndBQUlGQ1ZBSEFMQUFCdDFOcTUxVzRBUkFBQVhLdm1ycTM2Q2tBRUFNQTFhdTlZbndFQWdFRFZBOEF0QUFEVWRjVnV2ZVFHUUFRQVFCMVg3ZFRMWGdHSUFBQTQ1OHBkNmpNQUFCRG8wZ0J3Q3dBQXgxeTlReSsvQVJBQkFMQlBpOTNaNUJXQUNBQ0FiVnJ0ekdhZkFSQUJBUEJjeTEzWjlFT0FJZ0FBSG11OUk1di9GWUFJQUlCZjlkaU5YZjRNVUFRQXdMOTY3Y1J1L3c2QUNBQWdYYzlkMlBVZkFoSUJBS1RxdlFPNy8wdUF2UjhBQUxRMnd1N3JIZ0NsalBFZ0FLQ0ZVWGJlRUFGUXlqZ1BCQUN1TXRLdUd5WUFTaG5yd1FCQVRhUHR1S0VDb0pUeEhoQUFuRFhpYmh2dUM3cjMvWjl2MzN0L0RRQncxSWlMLzhOd053RDNSbjV3QVBETTZEdHM2QUFvWmZ3SENBQy9tMkYzRGY4RjN2TktBSUNSemJENFB3eC9BM0J2cGdjTFFKYlpkdFJVQVZES2ZBOFlnUFhOdUp1bSs0THZlU1VBUUU4ekx2NFAwOTBBM0p2NXdRTXd0OWwzME5SZi9EMjNBUUMwTVB2aS83REVOM0ZQQ0FCd2hWVVcvNGVsdnBsN1FnQ0FHbFpiL0IrbS9nekFNNnYrQndPZ25aVjN5YkxmMkQyM0FRRHNzZkxpLzdEOE4vZzdNUURBSXdsTC8xN1VOM3RQQ0FCUVN0N2kveEQ1VGQ4VEFnQ1pVaGYvaCtodi9uZGlBR0J0NlV2L25nZnhnQkFBV0l2Ri81a0hzb0VnQUppTGhmK2FCN1NUR0FBWWs2Vy9qNGQxa2lBQTZNUENQOGZEdTRBb0FLakxzcS9QQTIxTUhBQThac20zOVgrYXJXQ2FDemxwOXdBQUFBQkpSVTVFcmtKZ2dnPT0iLCAic2l6ZXMiOiAiNTEyeDUxMiIsICJ0eXBlIjogImltYWdlL3BuZyIsICJwdXJwb3NlIjogImFueSBtYXNrYWJsZSJ9XSwgImNhdGVnb3JpZXMiOiBbImdhbWVzIiwgImVudGVydGFpbm1lbnQiXX0=">
+  <link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#fff9f0">
+<title>🐾 動物連連看</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:        #fff9f0;
+  --bg2:       #fff3e0;
+  --card-bg:   #ffffff;
+  --card-brd:  #f0c080;
+  --card-sel:  #ff9800;
+  --card-done: #e8f5e9;
+  --card-done-brd: #a5d6a7;
+  --line-col:  #ff7043;
+  --text:      #5d4037;
+  --text-sub:  #a1887f;
+  --accent:    #ff9800;
+  --accent2:   #ff5722;
+  --green:     #43a047;
+  --shadow:    rgba(0,0,0,0.10);
+  --radius:    18px;
+  --cell:      64px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 0 32px;
+  overflow-x: hidden;
+}
+
+/* soft cloud background */
+body::before {
+  content: '';
+  position: fixed; inset: 0;
+  background:
+    radial-gradient(ellipse 60% 40% at 20% 10%, #ffe0b2 0%, transparent 60%),
+    radial-gradient(ellipse 50% 35% at 80% 90%, #fce4ec 0%, transparent 60%),
+    radial-gradient(ellipse 40% 30% at 70% 20%, #f3e5f5 0%, transparent 50%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+#app {
+  position: relative; z-index: 1;
+  width: 100%; max-width: 600px;
+  display: flex; flex-direction: column; align-items: center;
+  padding: 16px 12px;
+  gap: 14px;
+}
+
+/* ── HEADER ── */
+.header {
+  width: 100%;
+  display: flex; align-items: center; justify-content: space-between;
+  background: white;
+  border-radius: 24px;
+  padding: 12px 20px;
+  box-shadow: 0 4px 16px var(--shadow);
+  border: 2px solid #ffe0b2;
+}
+
+.title {
+  font-size: 22px; font-weight: 900;
+  color: var(--accent2);
+  letter-spacing: -0.5px;
+}
+
+.title span { color: var(--text); }
+
+/* ── STATS ── */
+.stats {
+  display: flex; gap: 10px; width: 100%;
+}
+
+.stat-card {
+  flex: 1;
+  background: white;
+  border-radius: 16px;
+  border: 2px solid #ffe0b2;
+  padding: 10px 8px;
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+  box-shadow: 0 3px 10px var(--shadow);
+}
+
+.stat-label {
+  font-size: 12px; color: var(--text-sub); font-weight: 700;
+}
+
+.stat-value {
+  font-size: 24px; font-weight: 900; color: var(--accent2);
+  line-height: 1;
+}
+
+/* ── BOARD WRAPPER ── */
+.board-wrap {
+  position: relative;
+  background: white;
+  border-radius: 24px;
+  border: 3px solid #ffe0b2;
+  padding: 10px;
+  box-shadow: 0 6px 24px var(--shadow);
+  touch-action: manipulation;
+}
+
+/* ── BOARD ── */
+#board {
+  display: grid;
+  gap: 5px;
+  position: relative;
+}
+
+/* ── CELL ── */
+.cell {
+  width: var(--cell); height: var(--cell);
+  background: var(--card-bg);
+  border: 2.5px solid var(--card-brd);
+  border-radius: var(--radius);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 30px;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.12s, box-shadow 0.12s, background 0.15s, border-color 0.15s;
+  box-shadow: 0 3px 8px var(--shadow);
+  position: relative;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.cell:hover:not(.empty):not(.matched) {
+  transform: scale(1.08);
+  box-shadow: 0 6px 16px rgba(255,152,0,0.25);
+  border-color: var(--accent);
+  z-index: 2;
+}
+
+.cell.selected {
+  border-color: var(--card-sel);
+  background: #fff8e1;
+  transform: scale(1.12);
+  box-shadow: 0 0 0 3px #ffcc02, 0 6px 20px rgba(255,152,0,0.35);
+  z-index: 3;
+}
+
+.cell.matched {
+  animation: matchPop 0.45s ease forwards;
+  pointer-events: none;
+}
+
+@keyframes matchPop {
+  0%   { transform: scale(1);    opacity: 1; }
+  40%  { transform: scale(1.25); opacity: 0.8; }
+  100% { transform: scale(0);    opacity: 0; background: var(--card-done); }
+}
+
+.cell.empty {
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+  pointer-events: none;
+  cursor: default;
+}
+
+.cell.hint-flash {
+  animation: hintFlash 0.6s ease 2;
+}
+
+@keyframes hintFlash {
+  0%,100% { border-color: var(--card-brd); background: var(--card-bg); }
+  50%      { border-color: var(--green); background: #e8f5e9; box-shadow: 0 0 0 3px #a5d6a7; }
+}
+
+/* ── SVG LINE OVERLAY ── */
+#line-svg {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+  z-index: 10;
+  overflow: visible;
+}
+
+.match-line {
+  stroke: var(--line-col);
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+  filter: drop-shadow(0 2px 4px rgba(255,112,67,0.4));
+  stroke-dasharray: 600;
+  stroke-dashoffset: 600;
+  animation: drawLine 0.3s ease forwards, fadeLine 0.2s ease 0.35s forwards;
+}
+
+@keyframes drawLine {
+  to { stroke-dashoffset: 0; }
+}
+@keyframes fadeLine {
+  to { opacity: 0; }
+}
+
+/* ── CONTROLS ── */
+.controls {
+  display: flex; gap: 10px; width: 100%;
+}
+
+.btn {
+  flex: 1;
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px; font-weight: 900;
+  padding: 14px 8px;
+  border: 3px solid transparent;
+  border-radius: 18px;
+  cursor: pointer;
+  transition: transform 0.1s, box-shadow 0.1s;
+  box-shadow: 0 4px 12px var(--shadow);
+  letter-spacing: 0.3px;
+}
+
+.btn:active { transform: scale(0.96); box-shadow: 0 2px 6px var(--shadow); }
+
+.btn-hint  { background: #e8f5e9; color: var(--green);  border-color: #a5d6a7; }
+.btn-reset { background: #fce4ec; color: #e91e63;        border-color: #f48fb1; }
+.btn-new   { background: #e3f2fd; color: #1976d2;        border-color: #90caf9; }
+
+/* ── HINT TEXT ── */
+.hint-text {
+  font-size: 16px; font-weight: 700;
+  color: var(--text-sub);
+  min-height: 24px;
+  text-align: center;
+  transition: color 0.2s;
+}
+.hint-text.warn  { color: #e53935; }
+.hint-text.good  { color: var(--green); }
+
+/* ── WIN OVERLAY ── */
+#win-overlay {
+  display: none;
+  position: fixed; inset: 0;
+  background: rgba(255,249,240,0.92);
+  z-index: 100;
+  align-items: center; justify-content: center;
+  flex-direction: column; gap: 20px;
+}
+#win-overlay.show { display: flex; }
+
+.win-box {
+  background: white;
+  border: 4px solid var(--accent);
+  border-radius: 32px;
+  padding: 36px 40px;
+  display: flex; flex-direction: column; align-items: center; gap: 14px;
+  box-shadow: 0 12px 48px rgba(255,152,0,0.25);
+  animation: winPop 0.5s cubic-bezier(0.175,0.885,0.32,1.275);
+}
+
+@keyframes winPop {
+  0%   { transform: scale(0.4) rotate(-8deg); opacity: 0; }
+  100% { transform: scale(1)   rotate(0deg);  opacity: 1; }
+}
+
+.win-emoji  { font-size: 64px; line-height: 1; }
+.win-title  { font-size: 28px; font-weight: 900; color: var(--accent2); }
+.win-sub    { font-size: 16px; color: var(--text-sub); font-weight: 700; text-align: center; line-height: 1.6; }
+.win-steps  { font-size: 36px; font-weight: 900; color: var(--accent); }
+
+/* ── PARTICLES ── */
+.particle {
+  position: fixed;
+  font-size: 28px;
+  pointer-events: none;
+  z-index: 200;
+  animation: burstOut 1s ease forwards;
+}
+@keyframes burstOut {
+  0%   { transform: translate(0,0) scale(1) rotate(0deg); opacity: 1; }
+  100% { transform: translate(var(--dx),var(--dy)) scale(0.2) rotate(var(--rot)); opacity: 0; }
+}
+
+/* mobile small */
+@media (max-width: 420px) {
+  :root { --cell: 40px; --radius: 10px; }
+  .cell { font-size: 20px; }
+  .title { font-size: 18px; }
+  .stat-value { font-size: 20px; }
+}
+@media (min-width: 421px) and (max-width: 520px) {
+  :root { --cell: 52px; --radius: 14px; }
+  .cell { font-size: 26px; }
+}
+</style>
+</head>
+<body>
+<div id="app">
+  <header class="header">
+    <div class="title">🐾 動物<span>連連看</span></div>
+    <div style="font-size:13px;color:var(--text-sub);font-weight:700;">找相同動物消除！</div>
+  </header>
+
+  <div class="stats">
+    <div class="stat-card">
+      <div class="stat-label">步數</div>
+      <div class="stat-value" id="stat-steps">0</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">剩餘</div>
+      <div class="stat-value" id="stat-remain">--</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">最佳</div>
+      <div class="stat-value" id="stat-best">--</div>
+    </div>
+  </div>
+
+  <div class="board-wrap">
+    <div id="board"></div>
+    <svg id="line-svg"></svg>
+  </div>
+
+  <p class="hint-text" id="hint">點選兩個相同的動物來消除！</p>
+
+  <div class="controls">
+    <button class="btn btn-hint"  id="btn-hint">💡 提示</button>
+    <button class="btn btn-reset" id="btn-reset">↺ 重玩</button>
+    <button class="btn btn-new"   id="btn-new">🎲 新局</button>
+  </div>
+</div>
+
+<div id="win-overlay">
+  <div class="win-box">
+    <div class="win-emoji">🎉</div>
+    <div class="win-title">恭喜過關！</div>
+    <div class="win-sub">所有動物都找到朋友了！<br>共用了</div>
+    <div class="win-steps" id="win-steps-val">0 步</div>
+    <button class="btn btn-new" style="width:180px;flex:none" id="win-next">🎲 再玩一局</button>
+  </div>
+</div>
+
+<script>
+// ══════════════════════════════════════════════
+//  CONFIG
+// ══════════════════════════════════════════════
+const COLS = 8, ROWS = 8;
+const ANIMALS = ['🐶','🐱','🐭','🐹','🐰','🦊','🐻','🐼','🐨','🐯','🦁','🐮','🐸','🐵','🐔','🐧'];
+// Use 16 types × 2 = 32 pairs = 64 cells for 8×8
+
+// ══════════════════════════════════════════════
+//  STATE
+// ══════════════════════════════════════════════
+let grid = [];      // ROWS × COLS, null = empty
+let selected = null; // {r, c}
+let steps = 0;
+let remain = 0;
+let initialGrid = [];
+let best = parseInt(localStorage.getItem('llk-best') || '0') || 0;
+
+// ══════════════════════════════════════════════
+//  GENERATE
+// ══════════════════════════════════════════════
+function newGame() {
+  // 32 pairs
+  const pool = [];
+  for (let i = 0; i < ANIMALS.length; i++) {
+    pool.push(ANIMALS[i], ANIMALS[i]);
+  }
+  // shuffle
+  for (let i = pool.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [pool[i], pool[j]] = [pool[j], pool[i]];
+  }
+  grid = [];
+  for (let r = 0; r < ROWS; r++) {
+    grid.push(pool.slice(r * COLS, r * COLS + COLS));
+  }
+  initialGrid = grid.map(row => [...row]);
+  selected = null;
+  steps = 0;
+  remain = ROWS * COLS;
+  updateStats();
+  renderBoard();
+  showHint('點選兩個相同的動物來消除！');
+  document.getElementById('win-overlay').classList.remove('show');
+}
+
+function resetGame() {
+  grid = initialGrid.map(row => [...row]);
+  selected = null;
+  steps = 0;
+  remain = grid.flat().filter(c => c !== null).length;
+  updateStats();
+  renderBoard();
+  showHint('重新開始囉！');
+  document.getElementById('win-overlay').classList.remove('show');
+}
+
+// ══════════════════════════════════════════════
+//  RENDER
+// ══════════════════════════════════════════════
+function renderBoard() {
+  const board = document.getElementById('board');
+  board.style.gridTemplateColumns = `repeat(${COLS}, var(--cell))`;
+  board.innerHTML = '';
+  document.getElementById('line-svg').innerHTML = '';
+
+  for (let r = 0; r < ROWS; r++) {
+    for (let c = 0; c < COLS; c++) {
+      const cell = document.createElement('div');
+      cell.className = 'cell' + (grid[r][c] === null ? ' empty' : '');
+      cell.dataset.r = r;
+      cell.dataset.c = c;
+      if (grid[r][c] !== null) cell.textContent = grid[r][c];
+      cell.addEventListener('click', () => onCellClick(r, c));
+      board.appendChild(cell);
+    }
+  }
+}
+
+function getCell(r, c) {
+  return document.querySelector(`[data-r="${r}"][data-c="${c}"]`);
+}
+
+function updateStats() {
+  document.getElementById('stat-steps').textContent  = steps;
+  document.getElementById('stat-remain').textContent = remain / 2;  // pairs left
+  document.getElementById('stat-best').textContent   = best || '--';
+}
+
+function showHint(msg, type = '') {
+  const el = document.getElementById('hint');
+  el.textContent = msg;
+  el.className = 'hint-text' + (type ? ' ' + type : '');
+}
+
+// ══════════════════════════════════════════════
+//  PATHFINDING — max 2 turns
+// ══════════════════════════════════════════════
+// Grid is ROWS×COLS; boundary = one-cell padding (virtual empty border)
+// Directions: 0=right,1=down,2=left,3=up
+const DR = [0,1,0,-1];
+const DC = [1,0,-1,0];
+
+function isEmpty(r, c) {
+  if (r < 0 || r >= ROWS || c < 0 || c >= COLS) return true; // border counts as empty
+  return grid[r][c] === null;
+}
+
+// BFS with turn count ≤ 2
+// Each state: {r, c, dir, turns}  dir=-1 means no direction yet
+function findPath(r1, c1, r2, c2) {
+  if (r1 === r2 && c1 === c2) return null;
+
+  // State: [r, c, dir, turns]
+  const visited = new Map(); // key -> min turns
+  const queue = [];
+  // start: no direction, 0 turns, path = [{r,c}]
+  queue.push({ r: r1, c: c1, dir: -1, turns: 0, path: [{r:r1,c:c1}] });
+
+  while (queue.length > 0) {
+    const { r, c, dir, turns, path } = queue.shift();
+
+    for (let d = 0; d < 4; d++) {
+      const nr = r + DR[d];
+      const nc = c + DC[d];
+      const newTurns = (dir === -1 || d === dir) ? turns : turns + 1;
+      if (newTurns > 2) continue;
+
+      // out of extended bounds (±1 outside grid)
+      if (nr < -1 || nr > ROWS || nc < -1 || nc > COLS) continue;
+
+      // target reached
+      if (nr === r2 && nc === c2) {
+        return [...path, {r: nr, c: nc}];
+      }
+
+      // must be empty to pass through
+      if (!isEmpty(nr, nc)) continue;
+
+      const key = `${nr},${nc},${d},${newTurns}`;
+      if (visited.has(key)) continue;
+      visited.set(key, newTurns);
+      queue.push({ r: nr, c: nc, dir: d, turns: newTurns, path: [...path, {r:nr,c:nc}] });
+    }
+  }
+  return null;
+}
+
+// ══════════════════════════════════════════════
+//  DRAW LINE
+// ══════════════════════════════════════════════
+function drawMatchLine(path) {
+  const svg = document.getElementById('line-svg');
+  const board = document.getElementById('board');
+  const bRect = board.getBoundingClientRect();
+  const wRect = document.querySelector('.board-wrap').getBoundingClientRect();
+  const gap = 5;
+  const cellPx = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--cell')) || 64;
+
+  function cellCenter(r, c) {
+    // position relative to board-wrap
+    const x = (c * (cellPx + gap)) + cellPx / 2 + 10; // 10 = board-wrap padding
+    const y = (r * (cellPx + gap)) + cellPx / 2 + 10;
+    return { x, y };
+  }
+
+  // simplify path to corners only
+  const corners = [path[0]];
+  for (let i = 1; i < path.length - 1; i++) {
+    const prev = path[i-1], cur = path[i], next = path[i+1];
+    const dr1 = cur.r - prev.r, dc1 = cur.c - prev.c;
+    const dr2 = next.r - cur.r, dc2 = next.c - cur.c;
+    if (dr1 !== dr2 || dc1 !== dc2) corners.push(cur);
+  }
+  corners.push(path[path.length - 1]);
+
+  const pts = corners.map(p => cellCenter(p.r, p.c));
+  const d = pts.map((p, i) => (i === 0 ? `M${p.x},${p.y}` : `L${p.x},${p.y}`)).join(' ');
+
+  const polyline = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+  polyline.setAttribute('d', d);
+  polyline.setAttribute('class', 'match-line');
+
+  // rough total length for dasharray
+  let len = 0;
+  for (let i = 1; i < pts.length; i++) {
+    len += Math.hypot(pts[i].x - pts[i-1].x, pts[i].y - pts[i-1].y);
+  }
+  polyline.style.strokeDasharray = len + 10;
+  polyline.style.strokeDashoffset = len + 10;
+
+  svg.appendChild(polyline);
+  setTimeout(() => polyline.remove(), 600);
+}
+
+// ══════════════════════════════════════════════
+//  INTERACTION
+// ══════════════════════════════════════════════
+function onCellClick(r, c) {
+  if (grid[r][c] === null) return;
+
+  if (!selected) {
+    selected = {r, c};
+    getCell(r, c).classList.add('selected');
+    showHint(`選中 ${grid[r][c]}，再點一個相同的！`);
+    return;
+  }
+
+  if (selected.r === r && selected.c === c) {
+    getCell(r, c).classList.remove('selected');
+    selected = null;
+    showHint('點選兩個相同的動物來消除！');
+    return;
+  }
+
+  const {r: r1, c: c1} = selected;
+
+  // different animal
+  if (grid[r1][c1] !== grid[r][c]) {
+    getCell(r1, c1).classList.remove('selected');
+    selected = {r, c};
+    getCell(r, c).classList.add('selected');
+    showHint(`${grid[r1][c1]} 和 ${grid[r][c]} 不一樣，換一個！`, 'warn');
+    return;
+  }
+
+  // same animal — find path
+  const path = findPath(r1, c1, r, c);
+  if (!path) {
+    showHint('這兩隻現在連不到，換個順序試試！', 'warn');
+    getCell(r1, c1).classList.remove('selected');
+    selected = {r, c};
+    getCell(r, c).classList.remove('selected');
+    getCell(r, c).classList.add('selected');
+    return;
+  }
+
+  // ✅ match!
+  drawMatchLine(path);
+  steps++;
+  remain -= 2;
+
+  const emoji = grid[r1][c1];
+  grid[r1][c1] = null;
+  grid[r][c]   = null;
+  selected = null;
+
+  const c1El = getCell(r1, c1);
+  const c2El = getCell(r, c);
+  c1El.classList.remove('selected');
+  c1El.classList.add('matched');
+  c2El.classList.add('matched');
+  setTimeout(() => {
+    c1El.classList.remove('matched');
+    c1El.classList.add('empty');
+    c1El.textContent = '';
+    c2El.classList.remove('matched');
+    c2El.classList.add('empty');
+    c2El.textContent = '';
+  }, 450);
+
+  updateStats();
+  showHint(`配對成功！${emoji} × 2 消除！`, 'good');
+
+  if (remain === 0) {
+    setTimeout(onWin, 600);
+  }
+}
+
+// ══════════════════════════════════════════════
+//  WIN
+// ══════════════════════════════════════════════
+function onWin() {
+  if (!best || steps < best) {
+    best = steps;
+    localStorage.setItem('llk-best', best);
+  }
+  document.getElementById('win-steps-val').textContent = `${steps} 步`;
+  document.getElementById('win-overlay').classList.add('show');
+  fireParticles();
+}
+
+function fireParticles() {
+  const pool = ANIMALS;
+  for (let i = 0; i < 28; i++) {
+    setTimeout(() => {
+      const p = document.createElement('div');
+      p.className = 'particle';
+      p.textContent = pool[Math.floor(Math.random() * pool.length)];
+      p.style.left = (Math.random() * window.innerWidth)  + 'px';
+      p.style.top  = (Math.random() * window.innerHeight * 0.5 + window.innerHeight * 0.2) + 'px';
+      const angle = Math.random() * 2 * Math.PI;
+      const dist  = 80 + Math.random() * 200;
+      p.style.setProperty('--dx', Math.cos(angle) * dist + 'px');
+      p.style.setProperty('--dy', (Math.sin(angle) * dist - 100) + 'px');
+      p.style.setProperty('--rot', (Math.random() * 360 - 180) + 'deg');
+      document.body.appendChild(p);
+      setTimeout(() => p.remove(), 1050);
+    }, i * 40);
+  }
+}
+
+// ══════════════════════════════════════════════
+//  HINT BUTTON — find first valid pair
+// ══════════════════════════════════════════════
+function doHint() {
+  // clear any selection
+  if (selected) {
+    getCell(selected.r, selected.c).classList.remove('selected');
+    selected = null;
+  }
+  for (let r1 = 0; r1 < ROWS; r1++) {
+    for (let c1 = 0; c1 < COLS; c1++) {
+      if (!grid[r1][c1]) continue;
+      for (let r2 = 0; r2 < ROWS; r2++) {
+        for (let c2 = 0; c2 < COLS; c2++) {
+          if (r1 === r2 && c1 === c2) continue;
+          if (grid[r1][c1] !== grid[r2][c2]) continue;
+          if (findPath(r1, c1, r2, c2)) {
+            // flash both
+            getCell(r1, c1).classList.add('hint-flash');
+            getCell(r2, c2).classList.add('hint-flash');
+            setTimeout(() => {
+              getCell(r1, c1)?.classList.remove('hint-flash');
+              getCell(r2, c2)?.classList.remove('hint-flash');
+            }, 1300);
+            showHint(`提示：${grid[r1][c1]} 可以配對！`, 'good');
+            return;
+          }
+        }
+      }
+    }
+  }
+  showHint('目前沒有可消除的配對，請重玩！', 'warn');
+}
+
+// ══════════════════════════════════════════════
+//  BUTTON EVENTS
+// ══════════════════════════════════════════════
+document.getElementById('btn-hint').addEventListener('click', doHint);
+document.getElementById('btn-reset').addEventListener('click', resetGame);
+document.getElementById('btn-new').addEventListener('click', newGame);
+document.getElementById('win-next').addEventListener('click', newGame);
+
+// ══════════════════════════════════════════════
+//  INIT
+// ══════════════════════════════════════════════
+newGame();
+</script>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js', {{ scope: './' }})
+          .then(r => console.log('[PWA] SW registered:', r.scope))
+          .catch(e => console.warn('[PWA] SW failed:', e));
+      });
+    }
+  </script>
+</body>
+</html>
